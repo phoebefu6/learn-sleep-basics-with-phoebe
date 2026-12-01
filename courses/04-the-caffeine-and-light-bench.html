@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Session 4 of 6. Bench night: run Noor's working week through a caffeine half-life model and the 2022 light thresholds in your browser. Four rungs, one anti-lever, and a half-life break that shows what no schedule can tell you about yourself.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="The caffeine and light bench - learn sleep basics with phoebe">
+<meta property="og:description" content="Session 4 of 6. Every cup halves on a clock, every hour of light lands in a band: Noor's week, computed rung by rung.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-sleep-basics-with-phoebe/courses/04-the-caffeine-and-light-bench.html">
+<meta property="og:image" content="https://phoebefu6.github.io/learn-sleep-basics-with-phoebe/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The caffeine and light bench - learn sleep basics with phoebe">
+<meta name="twitter:description" content="Session 4 of 6. Every cup halves on a clock, every hour of light lands in a band: Noor's week, computed rung by rung.">
+<meta name="twitter:image" content="https://phoebefu6.github.io/learn-sleep-basics-with-phoebe/assets/og-cover.png">
+<!-- social:end -->
+<title>Session 4 · The caffeine and light bench - learn sleep basics with phoebe</title>
+<link rel="stylesheet" href="../assets/style.css?v=1">
+</head>
+<body>
+
+<div class="toolbar">
+  <div class="wrap">
+    <span class="crumb"><a href="../index.html">learn-sleep-basics-with-phoebe</a> / Session 4 of 6</span>
+    <button class="btn" id="toggle-all" type="button">Expand all</button>
+    <button class="btn primary" id="zoom-toggle" type="button">Projector zoom: off</button>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow">Learn Sleep Basics with Phoebe · Session 4 of 6</div>
+    <h1>The caffeine and <span class="accent">light</span> bench</h1>
+    <p class="sub">Sessions 2 and 3 gave you the light thresholds; tonight adds the clock that every cup of coffee runs on. You will put Noor's working week through both in your browser: four rungs of changes she could make, one popular habit that undoes them, and a lever that shows the one thing a schedule cannot know about any of us, which is how fast our own body clears caffeine.</p>
+    <div class="chip-row">
+      <span class="chip level">🔴 Bench night</span>
+      <span class="chip audience">Anyone who drinks coffee or tea at work</span>
+      <span class="chip audience">A browser; nothing to install</span>
+      <span class="chip time">45 min</span>
+    </div>
+    <div class="agenda">
+      <span class="a1" style="flex:1">0-3 · Welcome</span>
+      <span class="a2" style="flex:3">3-12 · How the bench works</span>
+      <span class="a3" style="flex:6">12-38 · The bench, rung by rung</span>
+      <span class="a4" style="flex:1">38-45 · Q&amp;A</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="section" id="intro">
+    <div class="section-kicker">
+      <span class="klabel">Part 0</span>
+      <h2>Where we start</h2>
+    </div>
+    <p class="lede">Nothing on this bench happened. Noor is constructed, her week is fixed, and the light level of every place she sits is an assumed illustration, not a reading from a meter. What is real is the arithmetic and its inputs: drink sizes from the NHS and from a 2023 meta-analysis, the caffeine half-life and its range from an Institute of Medicine review, and the light thresholds from the 2022 expert recommendations. An independent Python run reproduces every number the bench prints. That makes it good for comparing one week with another and useless for telling anyone how they will sleep.</p>
+
+    <div class="callout tip">
+      <p><strong>Not medical advice.</strong> The bench models a healthy adult's week. Caffeine is cleared more slowly in pregnancy and with some medicines, and anyone with a heart condition or advice from a clinician about caffeine should follow that advice, not a bench. If sleep has been poor for weeks, see a GP; <a href="https://phoebefu6.github.io/learn-stress-control-with-phoebe/courses/06-your-stress-plan.html">Stress Control session 6 ↗</a> covers when and why.</p>
+    </div>
+
+    <div class="legend">
+      <span class="pill">🎫 Clear all three quiz questions to stamp your passport</span>
+      <span class="pill">modelled = printed by the bench, not measured</span>
+      <span class="pill">anti-lever and break = the red buttons</span>
+      <span class="pill">★ Build-along = run it yourself</span>
+    </div>
+
+    <div class="callout win">
+      <p><strong>★ What you walk out with tonight.</strong> How a half-life turns a cup into a curve, the modelled caffeine left at lights out for four versions of Noor's week, why moving the last cup helps less than the 8.8-hour rule suggests, how much bright daytime light an office day and a home day can actually reach, what one extra 4 pm coffee costs, and why your own half-life matters more than any of it.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-1">
+    <div class="section-kicker">
+      <span class="klabel">Part 1 · covers the half-life model and the light bands</span>
+      <h2>Every cup halves on a clock</h2>
+      <span class="tag concept">6 min live</span>
+    </div>
+    <p class="lede">Caffeine leaves the body at a steady proportional rate: in any stretch of time equal to one half-life, half of what is there goes. The Institute of Medicine's review puts the average half-life for healthy adults at about 5 hours, with a range from 1.5 to 9.5. So a 107 mg coffee at 15:30 is about 54 mg by 20:30 and about 27 by 01:30. Lights out at 23:00 falls in between.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="One 107 milligram coffee at 15:30 with a 5-hour half-life. 81.1 mg after 2 hours, 53.5 after 5, 37.8 at lights out 7.5 hours later, 26.8 after 10 hours. Gardiner and colleagues recommend at least 8.8 hours between a coffee and bed; at that point 31.6 mg remain in this model.">
+        <defs>
+          <filter id="s4aSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="5" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+        </defs>
+        <style>
+          .s4aH { font: 800 12px Inter, sans-serif; fill: #211C2E; }
+          .s4aL { font: 600 12px Inter, sans-serif; fill: #211C2E; }
+          .s4aS { font: 400 11px Inter, sans-serif; fill: #5E5770; }
+          .s4aB { font: 800 11px Inter, sans-serif; fill: #6E3F0A; }
+          .s4aA { font: 700 11px Inter, sans-serif; fill: #65548C; }
+          .s4aV { font: 800 16px Inter, sans-serif; fill: #453A63; }
+          .s4aN { font: 400 12px Inter, sans-serif; fill: #5E5770; }
+        </style>
+
+        <text class="s4aH" x="30" y="28">ONE COFFEE, 107 MG AT 15:30, HALF-LIFE 5 HOURS (MODELLED)</text>
+
+        <g filter="url(#s4aSk)" fill="none" stroke="#211C2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M80 250 H820"/>
+          <path d="M80 250 V60"/>
+          <rect x="500" y="62" width="320" height="188" rx="4" fill="#F5F2FA" stroke="#D4CEE0"/>
+          <polyline points="80.0,72.0 94.0,78.1 108.0,83.9 122.0,89.6 136.0,95.0 150.0,100.3 164.0,105.4 178.0,110.3 192.0,115.1 206.0,119.7 220.0,124.1 234.0,128.4 248.0,132.6 262.0,136.6 276.0,140.4 290.0,144.2 304.0,147.8 318.0,151.2 332.0,154.6 346.0,157.9 360.0,161.0 374.0,164.0 388.0,167.0 402.0,169.8 416.0,172.5 430.0,175.2 444.0,177.7 458.0,180.2 472.0,182.6 486.0,184.8 500.0,187.1 514.0,189.2 528.0,191.3 542.0,193.3 556.0,195.2 570.0,197.1 584.0,198.9 598.0,200.6 612.0,202.3 626.0,203.9 640.0,205.5 654.0,207.0 668.0,208.5 682.0,209.9 696.0,211.3 710.0,212.6 724.0,213.9 738.0,215.1 752.0,216.3 766.0,217.4 780.0,218.5 794.0,219.6 808.0,220.6" stroke="#65548C" stroke-width="2.6"/>
+          <path d="M500 62 V250" stroke="#94560F" stroke-dasharray="5 4"/>
+          <path d="M573 62 V250" stroke="#211C2E" stroke-dasharray="2 4"/>
+        </g>
+
+        <circle cx="80" cy="72" r="5" fill="#65548C"/>
+        <circle cx="192" cy="115" r="4.5" fill="#65548C"/>
+        <circle cx="360" cy="161" r="4.5" fill="#65548C"/>
+        <circle cx="500" cy="187" r="5" fill="#94560F"/>
+        <circle cx="640" cy="206" r="4.5" fill="#65548C"/>
+
+        <text class="s4aV" x="92" y="70">107 mg</text>
+        <text class="s4aL" x="202" y="107">81.1 after 2 h</text>
+        <text class="s4aL" x="370" y="153">53.5 after 5 h</text>
+        <text class="s4aB" x="490" y="177" text-anchor="end">37.8 at lights out</text>
+        <text class="s4aL" x="634" y="194">26.8 after 10 h</text>
+
+        <text class="s4aB" x="510" y="82">23:00 lights out</text>
+        <text class="s4aS" x="584" y="104">8.8 h after the cup:</text>
+        <text class="s4aS" x="584" y="120">Gardiner's minimum gap.</text>
+        <text class="s4aS" x="584" y="136">The model still has 31.6 mg.</text>
+
+        <text class="s4aA" x="80" y="270" text-anchor="middle">15:30</text>
+        <text class="s4aA" x="360" y="270" text-anchor="middle">20:30</text>
+        <text class="s4aA" x="500" y="270" text-anchor="middle">23:00</text>
+        <text class="s4aA" x="640" y="270" text-anchor="middle">01:30</text>
+
+        <text class="s4aN" x="30" y="304">Absorption is ignored: it is usually complete within 45 minutes, so the real curve peaks a little later.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - a cup does not switch off at a cut-off time; it halves, and the bench adds every cup's curve together</figcaption>
+    </figure>
+
+    <details class="card" open>
+      <summary><span class="mode live">Live</span>What the bench computes for caffeine<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Each drink adds its milligrams at the minute it is drunk; then every drink halves once per half-life; the bench adds all of them up at Noor's lights out each night. It runs the whole week from Monday 00:00, so a late Monday cup still counts, a little, on Tuesday night. Drink sizes: a 250 mL coffee is 107 mg, the standard serve Gardiner and colleagues used in their 2023 meta-analysis; a cup of tea is 75 mg, from the NHS.</p>
+        <p>It reports two things per night: the milligrams left at lights out, and the gap in hours between the last caffeinated drink and lights out. The gap is checked against the 8.8 hours Gardiner's meta-analysis of 24 studies found you need after a coffee to avoid losing sleep time. Their pooled effect of caffeine was 45 minutes less sleep and 9 minutes longer to fall asleep.</p>
+      </div>
+    </details>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>What the bench computes for light<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Every place Noor sits has an assumed melanopic light level, in lux at the eye (session 2). The bench splits each day into the three windows from Brown and colleagues' 2022 recommendations and counts minutes. Daytime, from waking to three hours before lights out: minutes at 250 or more. Evening, the last three hours: minutes above 10. Night, lights out to 07:00: minutes above 1.</p>
+        <p>The assumed levels sit where the recommendations say typical settings fall: an office desk at 150 (most office lighting is below 200 at the eye), outdoors in daylight at 1,000 (outdoor light is at least ten times indoor guideline levels), a desk beside a window at 300, ceiling lights at home at 50, a warm lamp at 8. The reference table under the bench lists them all.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>"I stop coffee at 3 pm, so it is fine."</strong> A sensible rule, and a cut-off is better than none. But a cut-off treats caffeine as if it switches off. A 15:30 coffee with an average half-life still has about a third of its caffeine in the body at 23:00. Whether that third matters for one person is exactly what nobody can tell from the outside, which is Part 3.</p>
+    </div>
+  </section>
+
+  <section class="section" id="demo-1">
+    <div class="section-kicker">
+      <span class="klabel">Build-along · the bench</span>
+      <h2>Noor's week, rung by rung</h2>
+      <span class="tag demo">★ 22 min · everyone builds</span>
+    </div>
+    <p class="lede">Start on rung 1 with the half-life at 5 hours and the anti-lever off. Read the verdict line, the six tiles and the two charts before you change anything. Then climb one rung at a time; each rung keeps everything from the rung before and changes one lever.</p>
+
+    <div id="sleep-bench" data-live-bench></div>
+
+    <div class="steps">
+      <div class="step">
+        <p><strong>Rung 1, Noor's usual week.</strong> Three coffees on office days with the last at 15:30, a tea before each 21:00 call, three drinks on home days with tea at 16:00. Ceiling lights all evening and a streetlight through thin curtains at night.</p>
+        <div class="prompt-box good"><span class="label">★ Rung 1 · what the bench prints</span>Caffeine at lights out    89.0 mg average, highest 121.7 (Tuesday)
+Nights inside the gap     5 of 5
+Busiest caffeine day      396 mg (under EFSA's 400)
+Bright daytime light      27.0 min a day, 0 of 5 days reach an hour
+Evening light over 10     900 min across the week
+Night light over 1        2,340 min across the week</div>
+      </div>
+      <div class="step">
+        <p><strong>Rung 2, move the last cup.</strong> The afternoon drink moves to lunchtime and the call tea becomes herbal. Every night is now outside the 8.8-hour gap. Look at what did not fall to zero.</p>
+        <div class="prompt-box good"><span class="label">★ Rung 2 · what changed</span>Nights inside the gap     5  -&gt;  0
+Caffeine at lights out    89.0  -&gt;  57.8 mg average
+Tuesday                   121.7 -&gt;  59.8 mg (the tea before the call is gone)
+Monday                    72.9  -&gt;  61.9 mg (the morning cups are still there)</div>
+      </div>
+      <div class="step">
+        <p><strong>Rung 3, find the daylight.</strong> Lunch outdoors every day, a 15-minute walk before work on home days, and the home desk moved beside the window. Caffeine does not move; the light chart does.</p>
+        <div class="prompt-box good"><span class="label">★ Rung 3 · bright daytime minutes</span>Office days   45  -&gt;  75 min   (walks to the station, lunch outside)
+Home days      0  -&gt; 645 min   (the window desk does most of it)
+Average       27.0 -&gt; 303.0 min a day, 5 of 5 days reach an hour</div>
+      </div>
+      <div class="step">
+        <p><strong>Rung 4, dim the evening.</strong> Warm lamps for the last three hours and blackout curtains. The 21:00 calls stay: Noor cannot move her client.</p>
+        <div class="prompt-box good"><span class="label">★ Rung 4 · evening and night</span>Evening light over 10   900  -&gt; 120 min   (the two 60-minute calls)
+Night light over 1     2,340 -&gt;   0 min</div>
+      </div>
+      <div class="step">
+        <p><strong>Press the anti-lever.</strong> Tick "one more 4 pm coffee" while rung 4 is on. It is the most common fix for an afternoon slump. Then untick it.</p>
+        <div class="prompt-box good"><span class="label">★ Anti-lever on rung 4</span>Caffeine at lights out    57.8  -&gt;  98.4 mg average
+Nights inside the gap     0     -&gt;  5 of 5
+Busiest caffeine day      321   -&gt;  428 mg (over EFSA's 400 on office days)
+One habit undoes rung 2 completely; rungs 3 and 4 are untouched.</div>
+      </div>
+      <div class="step">
+        <p><strong>Now your own week, on paper.</strong> List yesterday's caffeinated drinks with times, and your usual lights out. For each drink, halve it once for every 5 hours until lights out. Add them up. Then do it again with 9.5 hours.</p>
+        <div class="prompt-box good"><span class="label">★ Your week · by hand</span>DRINK        MG    TIME    HOURS TO LIGHTS OUT   LEFT AT 5 H   LEFT AT 9.5 H
+__________   ___   __:__   ____                  ____          ____
+__________   ___   __:__   ____                  ____          ____
+TOTAL AT LIGHTS OUT (modelled):                  ____ mg       ____ mg
+Your numbers will differ from Noor's; they are a comparison tool, not a forecast.</div>
+      </div>
+    </div>
+
+    <div class="callout tip">
+      <p><strong>Check the bench, not this page.</strong> Every figure in the steps above is what the bench prints for the default half-life of 5 hours. If you change the half-life first, the numbers in the steps will not match; set it back to 5 to follow along.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-2">
+    <div class="section-kicker">
+      <span class="klabel">Part 2 · covers what the four rungs teach</span>
+      <h2>What the ladder teaches</h2>
+      <span class="tag concept">4 min live</span>
+    </div>
+    <p class="lede">Each rung moved one family of numbers and left the others alone. That is the point of a ladder: you can see which change does which work.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four rungs, four measures. Caffeine at lights out, average milligrams: 89.0, 57.8, 57.8, 57.8. Bright daytime minutes a day: 27, 27, 303, 303. Evening minutes over 10 lux across the week: 900, 900, 900, 120. Night minutes over 1 lux: 2340, 2340, 2340, 0. Each rung moves one measure.">
+        <defs>
+          <filter id="s4bSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="17" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+        </defs>
+        <style>
+          .s4bH { font: 800 12px Inter, sans-serif; fill: #211C2E; }
+          .s4bL { font: 600 12px Inter, sans-serif; fill: #211C2E; }
+          .s4bS { font: 400 11px Inter, sans-serif; fill: #5E5770; }
+          .s4bA { font: 700 11px Inter, sans-serif; fill: #65548C; }
+          .s4bV { font: 800 16px Inter, sans-serif; fill: #453A63; }
+          .s4bW { font: 800 16px Inter, sans-serif; fill: #FFFFFF; }
+          .s4bN { font: 400 12px Inter, sans-serif; fill: #5E5770; }
+        </style>
+
+        <text class="s4bH" x="30" y="28">FOUR RUNGS, FOUR MEASURES (MODELLED, HALF-LIFE 5 H)</text>
+
+        <g filter="url(#s4bSk)" fill="none" stroke="#211C2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="260" y="48" width="140" height="34" rx="6" fill="#F5F2FA"/>
+          <rect x="410" y="48" width="140" height="34" rx="6" fill="#F5F2FA"/>
+          <rect x="560" y="48" width="140" height="34" rx="6" fill="#F5F2FA"/>
+          <rect x="710" y="48" width="140" height="34" rx="6" fill="#F5F2FA"/>
+
+          <rect x="260" y="96" width="140" height="44" rx="6" fill="#FFFFFF"/>
+          <rect x="410" y="96" width="140" height="44" rx="6" fill="#65548C" stroke="#453A63"/>
+          <rect x="560" y="96" width="140" height="44" rx="6" fill="#FFFFFF"/>
+          <rect x="710" y="96" width="140" height="44" rx="6" fill="#FFFFFF"/>
+
+          <rect x="260" y="152" width="140" height="44" rx="6" fill="#FFFFFF"/>
+          <rect x="410" y="152" width="140" height="44" rx="6" fill="#FFFFFF"/>
+          <rect x="560" y="152" width="140" height="44" rx="6" fill="#65548C" stroke="#453A63"/>
+          <rect x="710" y="152" width="140" height="44" rx="6" fill="#FFFFFF"/>
+
+          <rect x="260" y="208" width="140" height="44" rx="6" fill="#FFFFFF"/>
+          <rect x="410" y="208" width="140" height="44" rx="6" fill="#FFFFFF"/>
+          <rect x="560" y="208" width="140" height="44" rx="6" fill="#FFFFFF"/>
+          <rect x="710" y="208" width="140" height="44" rx="6" fill="#65548C" stroke="#453A63"/>
+
+          <rect x="260" y="264" width="140" height="44" rx="6" fill="#FFFFFF"/>
+          <rect x="410" y="264" width="140" height="44" rx="6" fill="#FFFFFF"/>
+          <rect x="560" y="264" width="140" height="44" rx="6" fill="#FFFFFF"/>
+          <rect x="710" y="264" width="140" height="44" rx="6" fill="#65548C" stroke="#453A63"/>
+        </g>
+
+        <text class="s4bA" x="272" y="70">1 · usual week</text>
+        <text class="s4bA" x="422" y="70">2 · move the cup</text>
+        <text class="s4bA" x="572" y="70">3 · daylight</text>
+        <text class="s4bA" x="722" y="70">4 · dim evening</text>
+
+        <text class="s4bL" x="30" y="116">Caffeine at lights out</text>
+        <text class="s4bS" x="30" y="132">mg, average night</text>
+        <text class="s4bV" x="280" y="124">89.0</text>
+        <text class="s4bW" x="430" y="124">57.8</text>
+        <text class="s4bV" x="580" y="124">57.8</text>
+        <text class="s4bV" x="730" y="124">57.8</text>
+
+        <text class="s4bL" x="30" y="172">Bright daytime light</text>
+        <text class="s4bS" x="30" y="188">min a day at 250 or more</text>
+        <text class="s4bV" x="280" y="180">27</text>
+        <text class="s4bV" x="430" y="180">27</text>
+        <text class="s4bW" x="580" y="180">303</text>
+        <text class="s4bV" x="730" y="180">303</text>
+
+        <text class="s4bL" x="30" y="228">Evening light over 10</text>
+        <text class="s4bS" x="30" y="244">min, week, last 3 hours</text>
+        <text class="s4bV" x="280" y="236">900</text>
+        <text class="s4bV" x="430" y="236">900</text>
+        <text class="s4bV" x="580" y="236">900</text>
+        <text class="s4bW" x="730" y="236">120</text>
+
+        <text class="s4bL" x="30" y="284">Night light over 1</text>
+        <text class="s4bS" x="30" y="300">min, week, lights out to 07:00</text>
+        <text class="s4bV" x="280" y="292">2,340</text>
+        <text class="s4bV" x="430" y="292">2,340</text>
+        <text class="s4bV" x="580" y="292">2,340</text>
+        <text class="s4bW" x="730" y="292">0</text>
+
+        <text class="s4bN" x="30" y="324">Filled box: the measure that rung moved. Noor and her light levels are constructed.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - each rung moves exactly one measure; no single change fixes a week</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Moving the cup helps less than the rule suggests<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Rung 2 takes every night out of the 8.8-hour gap, and caffeine at lights out falls by about a third, from 89.0 to 57.8 mg. It does not fall to zero, because the gap rule is about the last cup and the morning cups are still there. With a 5-hour half-life, three cups before 13:00 leave roughly half a coffee's worth at 23:00.</p>
+        <p>Is 57.8 mg a problem? The bench cannot say, and nor can anyone else from the outside. Gardiner's 8.8 hours came from studies that gave a single dose; the meta-analysis does not tell you how a day of several cups adds up in a particular person. What the bench shows honestly is the direction: the earlier the cups and the fewer of them, the less is left.</p>
+      </div>
+    </details>
+
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>Why the office days stay dim even on rung 3<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>On rung 3 the home days reach 645 bright minutes, because the window desk sits at an assumed 300 for most of the working day. The office days reach only 75: the walks to and from the station and a 30-minute lunch outside. The office desk itself, at an assumed 150, never counts, which is what Brown and colleagues warn about: typical office lighting puts less than 200 at the eye.</p>
+        <p>That is why the most effective daytime change for an office worker is usually where they sit or when they step outside, not a brighter lamp. Your own office may be brighter or darker than the assumption; session 2 shows how to estimate it.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>The 4 pm coffee.</strong> An afternoon dip in alertness is common, and a coffee is the obvious answer. On the bench one extra 107 mg cup at 16:00 puts every night back inside the 8.8-hour gap, raises caffeine at lights out from 57.8 to 98.4 mg and pushes office days to 428 mg, over the 400 mg a day that EFSA says raises no safety concern for healthy adults. A 10-minute nap or a walk outside are the two alternatives sessions 5 and 2 look at.</p>
+    </div>
+  </section>
+
+  <section class="section" id="part-3">
+    <div class="section-kicker">
+      <span class="klabel">Part 3 · covers the half-life range, the break lever</span>
+      <h2>The half-life nobody knows</h2>
+      <span class="tag concept">4 min live</span>
+    </div>
+    <p class="lede">Press the two red half-life buttons. The same rung 4 week, with every habit improved, leaves 1.4 mg at lights out at the fast end of the range and 144.7 mg at the slow end. Nothing Noor did changed. Only the body did.</p>
+
+    <figure class="zoomable">
+      <svg viewBox="0 0 880 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The same 15:30 coffee at lights out 23:00 under three half-lives: 3.3 mg at 1.5 hours, 37.8 at 5 hours, 61.9 at 9.5 hours. The same rung 4 week, average caffeine at lights out: 1.4 mg, 57.8 mg, 144.7 mg. The half-life range is from the Institute of Medicine review.">
+        <defs>
+          <filter id="s4cSk" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="29" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+        </defs>
+        <style>
+          .s4cH { font: 800 12px Inter, sans-serif; fill: #211C2E; }
+          .s4cL { font: 600 12px Inter, sans-serif; fill: #211C2E; }
+          .s4cS { font: 400 11px Inter, sans-serif; fill: #5E5770; }
+          .s4cB { font: 800 11px Inter, sans-serif; fill: #6E3F0A; }
+          .s4cV { font: 800 18px Inter, sans-serif; fill: #453A63; }
+          .s4cW { font: 800 12px Inter, sans-serif; fill: #FFFFFF; }
+          .s4cN { font: 400 12px Inter, sans-serif; fill: #5E5770; }
+        </style>
+
+        <text class="s4cH" x="30" y="28">SAME HABITS, THREE BODIES (MODELLED)</text>
+
+        <g filter="url(#s4cSk)" fill="none" stroke="#211C2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="30" y="48" width="260" height="34" rx="6" fill="#F5F2FA"/>
+          <rect x="310" y="48" width="260" height="34" rx="6" fill="#65548C" stroke="#453A63"/>
+          <rect x="590" y="48" width="260" height="34" rx="6" fill="#FBF2E6" stroke="#94560F"/>
+          <rect x="30" y="96" width="260" height="70" rx="8" transform="rotate(-0.5 160 131)" fill="#FFFFFF"/>
+          <rect x="310" y="96" width="260" height="70" rx="8" transform="rotate(0.5 440 131)" fill="#FFFFFF"/>
+          <rect x="590" y="96" width="260" height="70" rx="8" transform="rotate(-0.5 720 131)" fill="#FFFFFF"/>
+          <rect x="30" y="180" width="260" height="70" rx="8" transform="rotate(0.5 160 215)" fill="#FFFFFF"/>
+          <rect x="310" y="180" width="260" height="70" rx="8" transform="rotate(-0.5 440 215)" fill="#FFFFFF"/>
+          <rect x="590" y="180" width="260" height="70" rx="8" transform="rotate(0.5 720 215)" fill="#FFFFFF"/>
+        </g>
+
+        <text class="s4cL" x="46" y="70">Half-life 1.5 h, fast end</text>
+        <text class="s4cW" x="326" y="70">Half-life 5 h, about average</text>
+        <text class="s4cB" x="606" y="70">Half-life 9.5 h, slow end</text>
+
+        <text class="s4cS" x="46" y="118">one 15:30 coffee, left at 23:00</text>
+        <text class="s4cV" x="46" y="150">3.3 mg</text>
+        <text class="s4cS" x="326" y="118">one 15:30 coffee, left at 23:00</text>
+        <text class="s4cV" x="326" y="150">37.8 mg</text>
+        <text class="s4cS" x="606" y="118">one 15:30 coffee, left at 23:00</text>
+        <text class="s4cV" x="606" y="150">61.9 mg</text>
+
+        <text class="s4cS" x="46" y="202">rung 4 week, average at lights out</text>
+        <text class="s4cV" x="46" y="234">1.4 mg</text>
+        <text class="s4cS" x="326" y="202">rung 4 week, average at lights out</text>
+        <text class="s4cV" x="326" y="234">57.8 mg</text>
+        <text class="s4cS" x="606" y="202">rung 4 week, average at lights out</text>
+        <text class="s4cV" x="606" y="234">144.7 mg</text>
+
+        <text class="s4cN" x="30" y="276">Range 1.5 to 9.5 hours: Institute of Medicine 2001. The person's own half-life moves the result more than any rung.</text>
+      </svg>
+      <figcaption>🔍 Click to zoom - across the published half-life range, the body changes bedtime caffeine a hundredfold; a schedule changes it by a third</figcaption>
+    </figure>
+
+    <details class="card">
+      <summary><span class="mode live">Live</span>Why a bench cannot tell you your number<span class="mini">2 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>The Institute of Medicine review gives a mean of about 5 hours and a range from 1.5 to 9.5 among individuals. Nothing in a schedule tells you where you sit in that range. That is why the bench calls its half-life buttons a break: they break the idea that a rule from a page can be your rule.</p>
+        <p>What you can do is test on yourself, which is what your diary is for. Move your last cup earlier for a week and compare your minutes to fall asleep with the week before. If nothing changes, your body may be at the fast end, or caffeine is not your lever. If it changes a lot, you have learned more than any bench can tell you.</p>
+      </div>
+    </details>
+
+    <details class="card">
+      <summary><span class="mode self">Self-study</span>What the model leaves out<span class="mini">3 min</span><span class="caret">▶</span></summary>
+      <div class="body">
+        <p>Three honest limits. First, absorption: the bench adds a cup at the minute it is drunk, while peak blood levels arrive between 15 and 120 minutes later. At bedtime that barely matters; in the hour after a cup it does. Second, tolerance and sensitivity: the bench counts milligrams, not how alert a given milligram makes a given person. Third, the drinks: a coffee-shop coffee can contain more than the 107 mg standard serve, and the NHS says so on its own list.</p>
+        <p>The single-dose studies point the same way as the bench. Drake and colleagues gave 400 mg, about four coffees at once, at bedtime, 3 hours before or 6 hours before; all three disturbed sleep at home, and at 6 hours total sleep fell by 41 minutes on the objective monitor. A large dose late in the day is the clearest signal in the evidence.</p>
+      </div>
+    </details>
+
+    <div class="callout example">
+      <span class="ex-pill">Real world</span>
+      <p><strong>Two colleagues, one coffee rule.</strong> Two people in Noor's team both stop coffee at 14:00. One sleeps fine; the other lies awake. Teams tend to explain that difference with character ("she worries more"). The half-life range offers a plainer explanation that neither of them can see from the outside, and a diary week is how either of them would find out.</p>
+    </div>
+  </section>
+
+  <section class="section" id="exercise">
+    <div class="section-kicker">
+      <span class="klabel">Homework</span>
+      <h2>Before session 5</h2>
+      <span class="tag exercise">15 min</span>
+    </div>
+    <ol>
+      <li><strong>Finish your own caffeine table</strong> from the last build-along step, at 5 and at 9.5 hours.</li>
+      <li><strong>Pick one caffeine change</strong> for the coming week: an earlier last cup, one fewer cup, or a smaller one. Write it at the top of your diary.</li>
+      <li><strong>Pick one light change</strong>: lunch outside, a seat nearer a window, or lamps instead of ceiling lights for the last three hours.</li>
+      <li><strong>Keep filling the diary</strong>, lever columns included. Session 6 compares the week before with the week after.</li>
+    </ol>
+  </section>
+
+  <section class="section" id="quiz">
+    <div class="section-kicker">
+      <span class="klabel">Check yourself</span>
+      <h2>Three questions</h2>
+    </div>
+    <p>Clear all three and session 4 gets stamped in your passport.</p>
+
+    <div class="quiz-q" data-answer="2">
+      <p class="qtext">1 · On rung 2 every night is outside the 8.8-hour gap. Why is there still 57.8 mg of caffeine at lights out on an average night?</p>
+      <button class="qopt" type="button">A · The bench ignores the gap rule</button>
+      <button class="qopt" type="button">B · Herbal tea contains caffeine</button>
+      <button class="qopt" type="button">C · The morning cups are still halving; the gap rule only looks at the last cup</button>
+      <button class="qopt" type="button">D · The half-life is set to 9.5 hours</button>
+      <p class="qwhy">With a 5-hour half-life, three cups before lunchtime leave roughly half a coffee's worth at 23:00. Herbal tea is 0 mg on the bench.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="0">
+      <p class="qtext">2 · On rung 4, what does the anti-lever (one more 4 pm coffee) do?</p>
+      <button class="qopt" type="button">A · Average caffeine at lights out rises from 57.8 to 98.4 mg, every night goes back inside the 8.8-hour gap, and office days reach 428 mg</button>
+      <button class="qopt" type="button">B · Nothing, because the cup is before 17:00</button>
+      <button class="qopt" type="button">C · It cancels the daylight gains from rung 3</button>
+      <button class="qopt" type="button">D · It raises the evening light minutes</button>
+      <p class="qwhy">One habit undoes the caffeine rung completely and leaves the light rungs alone. 428 mg is over the 400 mg a day EFSA says raises no safety concern for healthy adults.</p>
+    </div>
+
+    <div class="quiz-q" data-answer="3">
+      <p class="qtext">3 · The same rung 4 week leaves 1.4 mg at lights out with a 1.5-hour half-life and 144.7 mg with 9.5 hours. What should you take from that?</p>
+      <button class="qopt" type="button">A · Everyone should assume the slow end to be safe</button>
+      <button class="qopt" type="button">B · The model is broken</button>
+      <button class="qopt" type="button">C · Half-life only matters for energy drinks</button>
+      <button class="qopt" type="button">D · Your own half-life, which no schedule reveals, moves bedtime caffeine more than any rung, so test a change on yourself with the diary</button>
+      <p class="qwhy">The Institute of Medicine range is 1.5 to 9.5 hours. A week with the last cup moved earlier, compared in your diary against the week before, is the personal test.</p>
+    </div>
+
+    <p class="quiz-score"></p>
+  </section>
+
+  <section class="section" id="official">
+    <div class="section-kicker">
+      <span class="klabel">Sources covered</span>
+      <h2>What this session teaches, and where it came from</h2>
+    </div>
+    <div class="covered">
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Institute of Medicine (2001). Caffeine for the Sustainment of Mental Task Performance, ch. 2 Pharmacology of caffeine. NCBI Bookshelf NBK223808.</span><span class="note">Half-life about 5 hours, range 1.5 to 9.5; peak 15 to 120 minutes after drinking</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Gardiner C et al. (2023). The effect of caffeine on subsequent sleep: a systematic review and meta-analysis. Sleep Medicine Reviews 69: 101764.</span><span class="note">107 mg standard coffee, the 8.8-hour gap, 45 minutes less sleep pooled</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Drake C, Roehrs T, Shambroom J, Roth T (2013). Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed. J Clin Sleep Med 9(11).</span><span class="note">400 mg at three timings; 41 minutes less sleep at 6 hours</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">EFSA NDA Panel (2015). Scientific opinion on the safety of caffeine. EFSA Journal 13(5): 4102.</span><span class="note">Up to 400 mg a day raises no safety concern for healthy non-pregnant adults</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">NHS. Foods to avoid in pregnancy: caffeine (amounts per drink). nhs.uk.</span><span class="note">Tea 75 mg a cup; coffee-shop coffee can contain more</span></div>
+      <div class="covered-row"><span class="status pill solid">✓</span><span class="name">Brown TM et al. (2022). Recommendations for daytime, evening, and nighttime indoor light exposure. PLOS Biology 20(3): e3001571.</span><span class="note">The three light windows and thresholds the bench counts against</span></div>
+      <div class="covered-row"><span class="status pill light">◐</span><span class="name">Noor's week and every light level</span><span class="note">Constructed and assumed; the bench compares weeks, it does not forecast anyone's sleep</span></div>
+    </div>
+    <p class="mono" style="margin-top:14px">Every fact on this page, and its verification tier, is recorded in the course's source map.</p>
+  </section>
+
+  <section class="cheat" id="cheatsheet">
+    <h3>Session 4 cheat sheet <span>· pin this</span></h3>
+    <div class="grid-2">
+      <div class="cheat-item"><b>A cup halves</b><span>Every half-life, half goes. Average about 5 h; range 1.5 to 9.5 h (IOM).</span></div>
+      <div class="cheat-item"><b>The gap</b><span>Coffee at least 8.8 h before bed (Gardiner 2023). It covers the last cup, not the day.</span></div>
+      <div class="cheat-item"><b>Rung 2</b><span>Move the last cup: 0 nights inside the gap, 89.0 to 57.8 mg at lights out.</span></div>
+      <div class="cheat-item"><b>Rungs 3 and 4</b><span>Daylight 27 to 303 min a day; evening over 10 lux 900 to 120 min a week.</span></div>
+      <div class="cheat-item"><b>The anti-lever</b><span>One 4 pm coffee: back to 98.4 mg, 5 nights inside the gap, 428 mg office days.</span></div>
+      <div class="cheat-item"><b>The break</b><span>Same week, 1.4 to 144.7 mg across the half-life range. Test on yourself with the diary.</span></div>
+    </div>
+  </section>
+
+  <div class="callout next">
+    <span class="nx-pill">Next session</span>
+    <p>The bench stops at the glass of coffee. Session 5 finishes the outside levers: what a glass of wine does to the first and second halves of the night, the warm bath that cools you down, a room that is dark and quiet enough, and why a 10-minute nap beat a 30-minute one in the lab.</p>
+  </div>
+
+  <footer class="pagefoot">
+    <span>Session 4 of 6 · learn-sleep-basics-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span>
+    <span><a href="03-light-by-night.html">← Prev: Light by night</a> &nbsp;·&nbsp; <a href="05-the-room-the-glass-and-the-nap.html">Next: The room, the glass and the nap →</a></span>
+  </footer>
+
+</main>
+
+<script src="../assets/sb-data.js?v=1"></script>
+<script src="../assets/sb-live.js?v=1"></script>
+<script src="../assets/app.js?v=1"></script>
+</body>
+</html>

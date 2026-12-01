@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Six sessions on sleep habits a working week can keep: what the hours consensus actually says, daylight and dim evenings by the 2022 light thresholds, caffeine on a half-life clock, alcohol, the room and naps, and a seven-night diary to test it all. Free, by Phoebe Fu. Not medical advice.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="Learn Sleep Basics with Phoebe">
+<meta property="og:description" content="Light, timing and wind-down as habits a working week can keep. One constructed hybrid worker, a caffeine and light bench in your browser, and a diary to test it on yourself.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-sleep-basics-with-phoebe/">
+<meta property="og:image" content="https://phoebefu6.github.io/learn-sleep-basics-with-phoebe/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Learn Sleep Basics with Phoebe">
+<meta name="twitter:description" content="Light, caffeine, the room and a sleep diary: sleep habits a working week can keep. Not medical advice.">
+<meta name="twitter:image" content="https://phoebefu6.github.io/learn-sleep-basics-with-phoebe/assets/og-cover.png">
+<!-- social:end -->
+<title>Learn Sleep Basics with Phoebe</title>
+<link rel="stylesheet" href="assets/style.css?v=1">
+<style>
+
+  .stats-row { display: flex; gap: 2.4rem; margin-top: 1.5rem; flex-wrap: wrap; }
+  .stat b { display: block; font-size: 2.1rem; font-weight: 800; line-height: 1.05; font-variant-numeric: tabular-nums; }
+  .stat span { font-size: .72rem; opacity: 1; text-transform: uppercase; letter-spacing: .09em; font-weight: 600; }
+
+  .course-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+  .course-card {
+    border: 1px solid var(--hairline);
+    border-top: 4px solid var(--diff, var(--indigo));
+    border-radius: var(--radius);
+    padding: 1.2rem 1.3rem 1.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    text-decoration: none;
+    color: var(--ink);
+    background: #fff;
+    transition: box-shadow .15s ease, border-color .15s ease, transform .15s ease;
+    position: relative;
+  }
+  .course-card:hover { border-color: var(--indigo-soft); border-top-color: var(--diff, var(--indigo)); box-shadow: 0 8px 28px rgba(var(--shadow-rgb),.16); transform: translateY(-3px); }
+  .course-card .cicon { font-size: 1.7rem; line-height: 1; }
+  .course-card .cnum { font-size: .72rem; font-weight: 700; color: var(--indigo-deep); text-transform: uppercase; letter-spacing: .1em; }
+  .course-card h3 { font-size: 1.05rem; font-weight: 800; line-height: 1.3; }
+  .course-card p { font-size: .85rem; color: var(--muted); flex: 1; }
+  .course-card .meta { display: flex; gap: .4rem; flex-wrap: wrap; }
+
+  .diff-legend { display: flex; gap: 1rem; margin-top: 1.6rem; font-size: .74rem; color: var(--muted); font-weight: 600; flex-wrap: wrap; }
+  .diff-legend i { display: inline-block; width: .85rem; height: .35rem; border-radius: 999px; margin-right: .35rem; vertical-align: middle; }
+
+  .paths { margin-top: 2.6rem; }
+  .paths h2 { font-size: 1.3rem; font-weight: 800; margin-bottom: .3rem; }
+  .paths .plede { color: var(--muted); font-size: .92rem; margin-bottom: .8rem; }
+  .path { display: flex; gap: .55rem; align-items: center; padding: .75rem 0; border-bottom: .5px solid var(--hairline); flex-wrap: wrap; }
+  .path:last-child { border-bottom: none; }
+  .path b { min-width: 15.5rem; font-size: .9rem; }
+  .path .pstep { background: var(--indigo-50); color: var(--indigo-deep); border-radius: 999px; padding: .16rem .68rem; font-weight: 700; font-size: .8rem; text-decoration: none; transition: all .12s ease; }
+  .path .pstep:hover { background: var(--indigo); color: #fff; }
+  .path .parr { color: var(--muted); font-weight: 700; }
+
+  .mm-section { margin-top: 1.6rem; }
+  .mm-section h2 { font-size: 1.3rem; font-weight: 800; margin-bottom: .2rem; }
+  .mm-section .mm-lede { color: var(--muted); font-size: .92rem; margin-bottom: .4rem; }
+  .mm-wrap { border: 1px solid var(--hairline); border-radius: var(--radius); background: linear-gradient(180deg,#fff,var(--indigo-50)); padding: .6rem; overflow-x: auto; }
+  .mm-svg { width: 100%; height: auto; display: block; max-width: 60rem; margin: 0 auto; min-width: 34rem; }
+  .mm-link { cursor: pointer; text-decoration: none; }
+  .mm-node rect { transition: opacity .15s ease, filter .15s ease; }
+  .mm-node text { pointer-events: none; }
+  .mm-link:hover .mm-node rect { filter: brightness(1.06); }
+  .mm-edge { transition: opacity .15s ease; }
+
+  .not-this { border: 1px solid var(--hairline); border-left: 4px solid var(--clay); border-radius: var(--radius); background: #fff; padding: 1.1rem 1.3rem; margin-top: 1.2rem; }
+  .not-this h3 { font-size: .95rem; font-weight: 800; margin-bottom: .5rem; }
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow">Learn with Phoebe · Mind &amp; Movement</div>
+    <h1>Learn <span class="accent">Sleep Basics</span> with Phoebe</h1>
+    <p class="sub">Light, timing and wind-down as habits a working week can keep. Six sessions on the levers you can pull from outside your head: what the sleep consensus actually says about hours, bright days and dim evenings by the 2022 expert light thresholds, caffeine on a half-life clock, alcohol, the room and naps, and a seven-night diary that tests every change on you rather than on a rule. One constructed hybrid worker, one bench in your browser, every number sourced or labelled.</p>
+    <div class="stats-row">
+      <div class="stat"><b data-count="6">6</b><span>sessions</span></div>
+      <div class="stat"><b data-count="4">4</b><span>rungs on the bench</span></div>
+      <div class="stat"><b data-count="3">3</b><span>outside levers</span></div>
+      <div class="stat"><b data-count="7">7</b><span>diary nights</span></div>
+      <div class="stat"><b data-count="45">45</b><span>min per session</span></div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="section">
+    <div class="paths" style="margin-top:0">
+      <h2>The six sessions 🌙 <span style="font-size:.85rem;font-weight:600;color:var(--muted)">· from "eight hours" folklore to a week you can test</span></h2>
+      <p class="plede">The running case is <strong>Noor, a constructed customer-success lead</strong>: three office days, two home days and two late calls a week. Noor, her week and the light level of every place she sits are invented for teaching, and every page says so.</p>
+      <p class="plede"><strong>Not medical advice.</strong> These pages teach everyday habits for healthy adults; they do not diagnose or treat anything. If poor sleep has lasted for weeks, if you snore loudly and wake gasping, or if you fall asleep in the day without meaning to, talk to a GP or doctor.</p>
+    </div>
+    <div class="course-grid">
+      <a class="course-card" href="courses/01-what-a-night-is-made-of.html" style="--diff:#34D399">
+        <span class="cicon">🌙</span>
+        <span class="cnum">Session 1 · foundations</span>
+        <h3>What a night is made of</h3>
+        <p>Seven or more hours, not eight for everyone. The three levers outside your head, where the rest of sleep is taught, and night one of a seven-night diary.</p>
+        <span class="meta"><span class="pill amber">▶ Start here</span></span>
+      </a>
+      <a class="course-card" href="courses/02-light-by-day.html" style="--diff:#34D399">
+        <span class="cicon">☀️</span>
+        <span class="cnum">Session 2 · foundations</span>
+        <h3>Light by day</h3>
+        <p>Melanopic light in plain words, the 250 lux daytime target at the eye, why most office lighting sits under 200, and a one-day light log.</p>
+        <span class="meta"><span class="pill">find the daylight</span></span>
+      </a>
+      <a class="course-card" href="courses/03-light-by-night.html" style="--diff:#FBBF24">
+        <span class="cicon">🕯️</span>
+        <span class="cnum">Session 3 · core</span>
+        <h3>Light by night</h3>
+        <p>Under 10 lux for the last three hours, under 1 in the bedroom, and what the screen studies really found: a strong lab effect, an unsettled everyday one.</p>
+        <span class="meta"><span class="pill">teach the disagreement</span></span>
+      </a>
+      <a class="course-card" href="courses/04-the-caffeine-and-light-bench.html" style="--diff:#F87171">
+        <span class="cicon">☕</span>
+        <span class="cnum">Session 4 · bench night</span>
+        <h3>The caffeine and light bench</h3>
+        <p>Noor's week in your browser: every cup halving on a clock, every hour of light in a band. Four rungs, a 4 pm coffee anti-lever and a half-life break.</p>
+        <span class="meta"><span class="pill amber">★ the bench</span></span>
+      </a>
+      <a class="course-card" href="courses/05-the-room-the-glass-and-the-nap.html" style="--diff:#FBBF24">
+        <span class="cicon">🛏️</span>
+        <span class="cnum">Session 5 · core</span>
+        <h3>The room, the glass and the nap</h3>
+        <p>What alcohol does to each half of the night, the warm bath that cools you, a dark and quiet room, and why a 10-minute nap beat a 30-minute one.</p>
+        <span class="meta"><span class="pill">the evening levers</span></span>
+      </a>
+      <a class="course-card" href="courses/06-a-week-you-can-keep.html" style="--diff:#FB923C">
+        <span class="cicon">📓</span>
+        <span class="cnum">Session 6 · deeper</span>
+        <h3>A week you can keep</h3>
+        <p>Read seven nights: time in bed, sleep, efficiency and how regular you are. Pick two levers, run a two-week check, and know when it is time for a doctor.</p>
+        <span class="meta"><span class="pill amber">📓 your plan</span></span>
+      </a>
+    </div>
+    <div class="diff-legend">
+      <span><i style="background:#34D399"></i>foundations</span>
+      <span><i style="background:#FBBF24"></i>core</span>
+      <span><i style="background:#FB923C"></i>deeper</span>
+      <span><i style="background:#F87171"></i>bench night</span>
+    </div>
+  </section>
+  <section class="section">
+    <div class="paths" style="margin-top:0">
+      <h2>Your passport 🎫</h2>
+      <p class="plede">Clear all three quiz questions in a session and it gets stamped. Six stamps means you can read what the hours consensus says, judge your light by day and by night, put a half-life on your coffee, set up the room and the glass, and read your own diary week. Stamps live in this browser only.</p>
+    </div>
+    <div class="pp-strip"></div>
+  </section>
+  <section class="section">
+    <div class="not-this">
+      <h3>What this is not, so you land in the right place 🧭</h3>
+      <table class="clean">
+        <tr><th>If your question is</th><th>Go here instead</th></tr>
+        <tr><td>How do sleep pressure and the body clock work, and what do lie-ins and all-nighters do?</td><td><a href="https://phoebefu6.github.io/learn-stress-control-with-phoebe/courses/04-the-sleep-bench.html">Stress Control, session 4 ↗</a></td></tr>
+        <tr><td>I cannot stop thinking about work at night</td><td><a href="https://phoebefu6.github.io/learn-stress-control-with-phoebe/courses/05-recovery-is-part-of-the-work.html">Stress Control, session 5 ↗</a></td></tr>
+        <tr><td>My sleep has been bad for months, or I think I have insomnia</td><td>a GP or doctor; <a href="https://phoebefu6.github.io/learn-stress-control-with-phoebe/courses/06-your-stress-plan.html">Stress Control, session 6 ↗</a> explains the first-line treatment</td></tr>
+        <tr><td>I want short movement breaks through a desk day</td><td><a href="https://phoebefu6.github.io/learn-office-energy-with-phoebe/">Office Energy ↗</a></td></tr>
+        <tr><td>I want a breathing or body-scan practice</td><td><a href="https://phoebefu6.github.io/learn-meditation-with-phoebe/">Meditation ↗</a></td></tr>
+        <tr><td>Snoring with gasping, sleepiness in the day, or legs that will not keep still at night</td><td>a doctor, not a habit course</td></tr>
+        <tr><td><strong>I am healthy, I work a normal week, and I want to change light, caffeine, the evening and the room on purpose.</strong></td><td><strong>you are in the right place</strong></td></tr>
+      </table>
+    </div>
+  </section>
+  <section class="section">
+    <div class="paths">
+      <h2>Choose your path 🗺️</h2>
+      <p class="plede">Three doors into the same idea: change what you can see from outside your head, then test it on yourself.</p>
+      <div class="path"><b>☕ I drink coffee all day</b>
+        <a class="pstep" href="courses/01-what-a-night-is-made-of.html">1</a><span class="parr">→</span>
+        <a class="pstep" href="courses/04-the-caffeine-and-light-bench.html">4</a><span class="parr">→</span>
+        <a class="pstep" href="courses/06-a-week-you-can-keep.html">6</a>
+        <span style="font-size:.82rem;color:var(--muted)">start the diary, put a half-life on your cups, test one change</span>
+      </div>
+      <div class="path"><b>💻 I am on screens until bed</b>
+        <a class="pstep" href="courses/01-what-a-night-is-made-of.html">1</a><span class="parr">→</span>
+        <a class="pstep" href="courses/03-light-by-night.html">3</a><span class="parr">→</span>
+        <a class="pstep" href="courses/05-the-room-the-glass-and-the-nap.html">5</a>
+        <span style="font-size:.82rem;color:var(--muted)">what screens do and do not do, then the room and the evening</span>
+      </div>
+      <div class="path"><b>🌙 The whole week</b>
+        <a class="pstep" href="courses/01-what-a-night-is-made-of.html">1</a><span class="parr">→</span>
+        <a class="pstep" href="courses/02-light-by-day.html">2</a><span class="parr">→</span>
+        <a class="pstep" href="courses/03-light-by-night.html">3</a><span class="parr">→</span>
+        <a class="pstep" href="courses/04-the-caffeine-and-light-bench.html">4</a><span class="parr">→</span>
+        <a class="pstep" href="courses/05-the-room-the-glass-and-the-nap.html">5</a><span class="parr">→</span>
+        <a class="pstep" href="courses/06-a-week-you-can-keep.html">6</a>
+        <span style="font-size:.82rem;color:var(--muted)">from folklore to a week you can keep</span>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="paths" style="margin-top:0">
+      <h2>What is honest here 🧾</h2>
+      <p class="plede">Sleep advice runs on round numbers, and only some of them have been measured. Each claim on these pages carries its status.</p>
+    </div>
+    <table class="clean">
+      <tr><th>Claim</th><th>Status</th></tr>
+      <tr><td>"Everyone needs eight hours"</td><td><strong>Not what the experts wrote.</strong> The 2015 AASM and Sleep Research Society consensus says 7 or more, regularly, and more than 9 may suit some. Session 1</td></tr>
+      <tr><td>Daytime 250, evening 10, bedroom 1 (melanopic lux at the eye)</td><td><strong>Expert consensus</strong> recommendations for healthy adults (Brown and colleagues, 2022). Sessions 2 and 3</td></tr>
+      <tr><td>"Blue light from phones ruins sleep"</td><td><strong>Unsettled for adults.</strong> Strong effects in a 4-hour lab study; no difference from Night Shift in a 167-person trial; a 2024 expert panel did not reach consensus for adults. Session 3</td></tr>
+      <tr><td>"No coffee after 3 pm"</td><td><strong>Close to the evidence, but blunt.</strong> A 2023 meta-analysis puts coffee at least 8.8 hours before bed; half-life varies from 1.5 to 9.5 hours between people. Session 4</td></tr>
+      <tr><td>"A nightcap helps you sleep"</td><td><strong>Half true.</strong> Alcohol speeds sleep onset and disrupts the second half of the night. Session 5</td></tr>
+      <tr><td>Every bench number, Noor and the light level of every place she sits</td><td><strong>Modelled or constructed,</strong> for comparing weeks, never for forecasting anyone's sleep</td></tr>
+    </table>
+  </section>
+  <section class="section mm-section">
+    <h2>The knowledge map 🧠</h2>
+    <p class="mm-lede">The whole path at a glance - hover a session to spotlight its concepts, click any node to jump in.</p>
+    <div class="mm-wrap"><div id="mindmap"></div></div>
+  </section>
+  <footer class="pagefoot">
+    <span>learn-sleep-basics-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span>
+    <span>Neighbours on the shelf: <a href="https://phoebefu6.github.io/learn-stress-control-with-phoebe/">Stress Control ↗</a> &nbsp;·&nbsp; <a href="https://phoebefu6.github.io/learn-office-energy-with-phoebe/">Office Energy ↗</a> &nbsp;·&nbsp; <a href="https://phoebefu6.github.io/learn-meditation-with-phoebe/">Meditation ↗</a></span>
+  </footer>
+</main>
+<script>
+window.MINDMAP_DATA = {
+ "title": "Sleep\nBasics",
+ "centerColor": "#453A63",
+ "sessions": [
+  {
+   "label": "What a night\nis made of",
+   "href": "courses/01-what-a-night-is-made-of.html",
+   "color": "#34D399",
+   "concepts": [
+    {
+     "label": "7 or more, not 8",
+     "href": "courses/01-what-a-night-is-made-of.html"
+    },
+    {
+     "label": "Three outside levers",
+     "href": "courses/01-what-a-night-is-made-of.html"
+    },
+    {
+     "label": "The diary night",
+     "href": "courses/01-what-a-night-is-made-of.html"
+    }
+   ]
+  },
+  {
+   "label": "Light\nby day",
+   "href": "courses/02-light-by-day.html",
+   "color": "#34D399",
+   "concepts": [
+    {
+     "label": "Melanopic light",
+     "href": "courses/02-light-by-day.html"
+    },
+    {
+     "label": "250 at the eye",
+     "href": "courses/02-light-by-day.html"
+    },
+    {
+     "label": "Offices sit under 200",
+     "href": "courses/02-light-by-day.html"
+    }
+   ]
+  },
+  {
+   "label": "Light\nby night",
+   "href": "courses/03-light-by-night.html",
+   "color": "#FBBF24",
+   "concepts": [
+    {
+     "label": "10 in the evening",
+     "href": "courses/03-light-by-night.html"
+    },
+    {
+     "label": "1 in the bedroom",
+     "href": "courses/03-light-by-night.html"
+    },
+    {
+     "label": "Screens: unsettled",
+     "href": "courses/03-light-by-night.html"
+    }
+   ]
+  },
+  {
+   "label": "The caffeine and\nlight bench",
+   "href": "courses/04-the-caffeine-and-light-bench.html",
+   "color": "#F87171",
+   "concepts": [
+    {
+     "label": "A cup halves",
+     "href": "courses/04-the-caffeine-and-light-bench.html"
+    },
+    {
+     "label": "The 8.8-hour gap",
+     "href": "courses/04-the-caffeine-and-light-bench.html"
+    },
+    {
+     "label": "Half-life 1.5 to 9.5 h",
+     "href": "courses/04-the-caffeine-and-light-bench.html"
+    }
+   ]
+  },
+  {
+   "label": "The room, the\nglass, the nap",
+   "href": "courses/05-the-room-the-glass-and-the-nap.html",
+   "color": "#FBBF24",
+   "concepts": [
+    {
+     "label": "Alcohol: two halves",
+     "href": "courses/05-the-room-the-glass-and-the-nap.html"
+    },
+    {
+     "label": "Warm bath, cool core",
+     "href": "courses/05-the-room-the-glass-and-the-nap.html"
+    },
+    {
+     "label": "10 minutes beats 30",
+     "href": "courses/05-the-room-the-glass-and-the-nap.html"
+    }
+   ]
+  },
+  {
+   "label": "A week you\ncan keep",
+   "href": "courses/06-a-week-you-can-keep.html",
+   "color": "#FB923C",
+   "concepts": [
+    {
+     "label": "Read the diary",
+     "href": "courses/06-a-week-you-can-keep.html"
+    },
+    {
+     "label": "Two levers, two weeks",
+     "href": "courses/06-a-week-you-can-keep.html"
+    },
+    {
+     "label": "When to get help",
+     "href": "courses/06-a-week-you-can-keep.html"
+    }
+   ]
+  }
+ ]
+};
+</script>
+<script src="assets/mindmap.js?v=1"></script>
+<script src="assets/app.js?v=1"></script>
+</body>
+</html>
