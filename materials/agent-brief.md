@@ -62,7 +62,7 @@ about depth, never a target.
 - Every number comes from the map or is labelled constructed / modelled / assumed. Bench numbers
   are ONLY those in the map's canon table and rung lines (half-life 5 h unless stated).
 - Contested evidence: teach the disagreement; never resolve what the literature has not (screens).
-- Never "draw" or "draws".
+- Describe chance in plain words.
 - No Chinese terms.
 - Do not reteach the seams: the two-process model (sleep pressure and body clock), schedules,
   lie-ins, all-nighters (Stress Control s4); mental switching off / shutdown routine (Stress
